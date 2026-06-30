@@ -1,0 +1,12 @@
+# configs/esrgan_config.yaml
+enhancement:
+  scale: 4
+  weight_l1: 1.0
+  weight_perceptual: 1.0
+  weight_gan: 0.1
+  lr_g: 0.0001
+  lr_d: 0.0001
+  epochs: 100
+  save_dir: "weights/enhancement"
+  log_dir: "logs/enhancement"
+  log_freq: 50

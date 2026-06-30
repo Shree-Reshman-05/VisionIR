@@ -1,0 +1,12 @@
+# configs/pix2pixhd_config.yaml
+colorization:
+  num_classes: 6
+  num_scales: 3
+  epochs: 50
+  lr_g: 0.0002
+  lr_d: 0.0002
+  step_size: 30
+  use_amp: true
+  use_wandb: false
+  checkpoint_dir: "weights/colorization"
+  log_dir: "logs/colorization"
